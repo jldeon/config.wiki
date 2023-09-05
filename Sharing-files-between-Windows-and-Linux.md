@@ -32,7 +32,7 @@ it could be guessed easily.
 
 You can then add this key (or your existing key) to the Windows ssh agent with:
 
-````
+```
 # By default the ssh-agent service is disabled. Configure it to start automatically.
 # Make sure you're running as an Administrator.
 Get-Service ssh-agent | Set-Service -StartupType Automatic
